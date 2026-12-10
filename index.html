@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sada.muz — Музыка в твоем ритме</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <nav>
+        <a href="index.html" class="logo">Sada<span>.muz</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="features.html">Возможности</a></li>
+            <li><a href="download.html">Скачать</a></li>
+            <li><a href="about.html">О проекте</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>
+            <span class="typewriter-text" data-text="Твоя музыка."></span><br>
+            <span class="typewriter-text highlight" data-text="Твой ритм."></span>
+        </h1>
+        
+        <p class="reveal">Sada.muz — минималистичный десктопный плеер для тех, кто ценит удобство. Поиск по Яндекс.Музыке, SoundCloud, YouTube и Audius, локальная медиатека и умный кэш — всё в одном окне.</p>
+        
+        <!-- ДОБАВЛЕНА КНОПКА СКАЧАТЬ -->
+        <div class="download-buttons reveal" style="margin-bottom: 2rem;">
+            <a href="download.html" class="btn btn-primary">
+                Скачать
+            </a>
+        </div>
+    </section>
+
+    <!-- БЕГУЩАЯ СТРОКА (БЕЗ ОБРЫВОВ) -->
+    <div class="marquee-wrapper">
+        <div class="marquee-content">
+            <!-- Дублируем контент для бесконечности -->
+            <span>Яндекс.Музыка</span>
+            <span>SoundCloud</span>
+            <span>YouTube</span>
+            <span>Audius</span>
+            <span>Умный кэш до 2 ГБ</span>
+            <span>Локальная медиатека</span>
+            
+            <!-- Точная копия для seamless-эффекта -->
+            <span>Яндекс.Музыка</span>
+            <span>SoundCloud</span>
+            <span>YouTube</span>
+            <span>Audius</span>
+            <span>Умный кэш до 2 ГБ</span>
+            <span>Локальная медиатека</span>
+        </div>
+    </div>
+
+    <!-- СЛАЙДЕР СО СКРИНШОТАМИ -->
+    <section class="showcase reveal">
+        <div class="slider-container">
+            <!-- Сюда вставляй свои картинки. Пока стоят плейсхолдеры -->
+            <div class="slide active">
+                <img src="screenshots/1.jpg" alt="Скриншот 1" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="slide">
+                <img src="screenshots/2.jpg" alt="Скриншот 2" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="slide">
+                <img src="screenshots/3.jpg" alt="Скриншот 3" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="slide">
+                <img src="screenshots/4.jpg" alt="Скриншот 4" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <span class="mint">Sada.muz</span>. Сделано с любовью к музыке.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
